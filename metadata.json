@@ -1,0 +1,6 @@
+{
+  "name": "Abdelkrim Kaabar AI Ethics",
+  "description": "An interactive hub for AI ethics guidelines, features moral evaluation and customized ethics charters, inspired by Abdelkrim Kaabar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
