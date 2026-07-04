@@ -4,7 +4,7 @@ import { Language, CharterResult } from "../types";
 import { locales } from "../locales";
 import { Award, Copy, Check, Printer, FileText, Sparkles, Building, CheckSquare, Square, Download, Share2 } from "lucide-react";
 
-const ethicsSeal = "/src/assets/images/ai_ethics_seal_1783121846450.jpg";
+const ethicsSeal = "/ai_ethics_seal_1783121846450.jpg";
 
 interface CharterBuilderProps {
   lang: Language;

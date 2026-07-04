@@ -3,7 +3,7 @@ import { Language } from "../types";
 import { locales } from "../locales";
 import { Globe, Shield, Sparkles, UserCheck } from "lucide-react";
 
-const ethicsSeal = "/src/assets/images/ai_ethics_seal_1783121846450.jpg";
+const ethicsSeal = "/ai_ethics_seal_1783121846450.jpg";
 
 interface HeroProps {
   lang: Language;
